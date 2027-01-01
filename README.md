@@ -2,6 +2,10 @@
 
 An [Umbrel](https://umbrel.com) community app store that ships LibreDB Studio.
 
+LibreDB Studio is also in the official Umbrel App Store, at
+https://apps.umbrel.com/app/libredb-studio. Install it from there unless you need
+the newest release before the official store has it.
+
 ## Install
 
 1. Open your umbrelOS dashboard and go to the App Store.
@@ -20,11 +24,8 @@ LibreDB Studio is an open source database IDE you run on your own server and
 use from a browser. Nothing is installed on anyone's laptop, and the database
 never has to be reachable from the internet. MIT licensed, no paid tier.
 
-It ships 27 engine drivers of its own and reaches 55 engines in total, because
-another 28 speak one of those wire protocols. Speaking the same protocol is not
-the same as having the same catalog, so some of those 28 answer only in part,
-usually missing row counts, sizes and the monitoring panels. The product
-repository lists this engine by engine.
+It connects to more than forty database engines; the product repository lists
+what works on each of them.
 
 Source: https://github.com/libredb/libredb-studio
 Issues: https://github.com/libredb/libredb-studio/issues
